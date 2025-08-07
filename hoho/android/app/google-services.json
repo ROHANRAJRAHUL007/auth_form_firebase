@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "149798568131",
+    "project_id": "again-ca510",
+    "storage_bucket": "again-ca510.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149798568131:android:4413874fa975110d9ae276",
+        "android_client_info": {
+          "package_name": "com.example.hoho"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoUal7C1eUJpFOvo86HNigccoTPrdM5XU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
